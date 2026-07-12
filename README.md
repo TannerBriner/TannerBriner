@@ -2,7 +2,7 @@
 
 AI/Data professional focused on turning messy operational data and workflows into decisions and working tools. Currently open to AI/Data Science and AI workflow/solutions roles.
 
-📫 [LinkedIn](www.linkedin.com/in/tanner-briner)
+📫 [LinkedIn](https://www.linkedin.com/in/tanner-briner)
 
 ---
 

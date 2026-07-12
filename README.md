@@ -20,12 +20,6 @@ Two interactive dashboards built on the same ticket workflow data: one for opera
 An autonomous research agent built on Claude's native tool-use API — plans its own searches, decides when it has enough information, and writes fully cited, MLA-formatted reports without a fixed pipeline.
 **[Repo →](https://github.com/TannerBriner/ai-research-agent)**
 
-### 🔬 [AI] TensorFlow Model Training — coming soon
-A model trained and evaluated end-to-end with TensorFlow.
-
-### 📚 [AI] RAG Q&A App — coming soon
-A retrieval-augmented Q&A application grounded in a real document set.
-
 ### 🕸️ [AI] Multi-Agent Collaboration System — coming soon
 Multiple specialized agents coordinating on a shared task.
 
